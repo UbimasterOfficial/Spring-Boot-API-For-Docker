@@ -49,7 +49,7 @@ This will:
 
 • MySQL Database runs internally on port 3306
 
-✅ Notes
+## ✅ Notes
 
 • Update application.properties if you change DB name, user, or password.
 
